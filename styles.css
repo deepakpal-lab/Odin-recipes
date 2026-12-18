@@ -1,0 +1,24 @@
+
+h1 {
+    color: blue;
+    background-color: rgb(218, 218, 111);
+     font-size: 30px;
+}
+
+
+/* Type selector */
+p {
+    color: red;
+    font-size: 18px;
+}
+
+/* Class selector */
+.heading {
+    color: blue;
+}
+
+/* ID selector */
+#title {
+    color: green;
+}
+
